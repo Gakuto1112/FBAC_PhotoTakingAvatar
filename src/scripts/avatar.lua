@@ -43,6 +43,7 @@ local function init()
 	screenSplitLines:init()
 
 	models.models.main.World:setPos(BASE_POS:copy():scale(16))
+	models.models.main.World:setScale(0.9375, 0.9375, 0.9375)
 	for _, modelPart in ipairs(models.models.main.World:getChildren()) do
 		resetModelParent(modelPart)
 	end
